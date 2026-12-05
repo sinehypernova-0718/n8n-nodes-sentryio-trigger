@@ -1,0 +1,19 @@
+{
+	"node": "@sinehypernova-0718/n8n-nodes-sentryio-trigger.sentryioTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Utility"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/sinehypernova-0718/n8n-nodes-sentryio-trigger?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/sinehypernova-0718/n8n-nodes-sentryio-trigger?tab=readme-ov-file"
+			}
+		]
+	},
+	"alias": ["Sentry.io", "Sentry.io", "Sentry error tracking", "Sentry monitoring"]
+}
