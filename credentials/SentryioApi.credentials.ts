@@ -7,11 +7,11 @@ import type {
 } from 'n8n-workflow';
 
 export class SentryioApi implements ICredentialType {
-	name = 'sentryioApi';
+	name = 'sentryIoApi';
 
 	displayName = 'Sentry.io API';
 
-	icon: Icon = { light: 'file:../icons/sentry.svg', dark: 'file:../icons/sentryio.dark.svg' };
+	icon: Icon = { light: 'file:../icons/sentryio.svg', dark: 'file:../icons/sentryio.dark.svg' };
 
 	documentationUrl =
 		'https://docs.sentry.io/api/auth/';

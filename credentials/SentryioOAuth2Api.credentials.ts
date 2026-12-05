@@ -7,7 +7,7 @@ export class SentryioOAuth2Api implements ICredentialType {
 
 	displayName = 'Sentry.io OAuth2 API';
 
-	icon: Icon = { light: 'file:../icons/sentry.svg', dark: 'file:../icons/sentryio.dark.svg' };
+	icon: Icon = { light: 'file:../icons/sentryio.svg', dark: 'file:../icons/sentryio.dark.svg' };
 
 	documentationUrl = 'https://docs.sentry.io/api/auth/';
 

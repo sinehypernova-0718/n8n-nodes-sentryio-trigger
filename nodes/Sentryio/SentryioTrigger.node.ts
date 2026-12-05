@@ -14,7 +14,7 @@ export class SentryioTrigger implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Sentry.io Trigger',
 		name: 'sentryioTrigger',
-		icon: { light: 'file:../../icons/sentry.svg', dark: 'file:../../icons/sentryio.dark.svg' },
+		icon: { light: 'file:../../icons/sentryio.svg', dark: 'file:../../icons/sentryio.dark.svg' },
 		group: ['trigger'],
 		version: 1,
 		subtitle: '={{$parameter["event"]}}',
