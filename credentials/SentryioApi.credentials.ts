@@ -7,7 +7,7 @@ import type {
 } from 'n8n-workflow';
 
 export class SentryioApi implements ICredentialType {
-	name = 'sentryIoApi';
+	name = 'sentryioApi';
 
 	displayName = 'Sentry.io API';
 
